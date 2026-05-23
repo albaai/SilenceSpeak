@@ -1,0 +1,14 @@
+{
+  "name": "SilenceSpeak",
+  "short_name": "SilenceSpeak",
+  "description": "Your voice when words are hard. Premium text-to-speech and quick communication.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#05060A",
+  "theme_color": "#05060A",
+  "icons": [
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
